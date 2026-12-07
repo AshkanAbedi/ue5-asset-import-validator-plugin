@@ -11,24 +11,23 @@
 			"AdditionalDependencies": [
 				"CoreUObject"
 			]
-		},
-		{
-			"Name": "AssetValidator",
-			"Type": "Editor",
-			"LoadingPhase": "PostEngineInit",
-			"AdditionalDependencies": [
-				"Engine",
-				"DataValidation"
-			]
 		}
 	],
 	"Plugins": [
+		{
+			"Name": "AssetImportValidator",
+			"Enabled": true
+		},
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
 			"TargetAllowList": [
 				"Editor"
 			]
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
 		},
 		{
 			"Name": "PythonAutomationTest",

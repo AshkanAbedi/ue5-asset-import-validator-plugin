@@ -1,0 +1,36 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Asset Import Validator",
+	"Description": "Checks assets against your project's rules the moment they are imported, and through Unreal's Data Validation.",
+	"Category": "Editor",
+	"CreatedBy": "Ashkan Abedi",
+	"CreatedByURL": "https://github.com/AshkanAbedi",
+	"DocsURL": "https://github.com/AshkanAbedi/ue5-asset-import-validator-plugin#readme",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/AshkanAbedi/ue5-asset-import-validator-plugin/issues",
+	"EngineVersion": "5.6.0",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AssetImportValidator",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "DataValidation",
+			"Enabled": true
+		}
+	]
+}

@@ -11,8 +11,8 @@ validate-textures:
   image: adamrehn/ue5-full:5.6
   script:
     - echo "Running UE validation..."
-    - ue4cli configure --project=$CI_PROJECT_DIR/assetvalidate_plugin.uproject
-    - UnrealEditor assetvalidate_plugin.uproject -run=pythonscript -script="Content/Python/CI_AssetValidator.py" -nullrhi -unattended -stdout -NoLogTimes -log
+    - ue4cli configure --project=$CI_PROJECT_DIR/AssetImportValid.uproject
+    - UnrealEditor AssetImportValid.uproject -run=pythonscript -script="Content/Python/CI_AssetValidator.py" -nullrhi -unattended -stdout -AllowStdOutLogVerbosity -NoLogTimes -log
   artifacts:
     paths:
       - Saved/Logs/

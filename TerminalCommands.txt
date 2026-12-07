@@ -1,3 +1,2 @@
- & "C:\Unreal\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor.exe" "C:\Unreal\Projects\assetimportvalidator_ue5_plugin\assetvalidate_plugin.uproject" -run=pythonscript -script="C:\Unreal\Projects\assetimportvalidator_ue5_plugin\Content\Python\CI_AssetValidator.py" -nullrhi -unattended -stdout -NoLogTimes
- 
- 
+# Run the CI asset check locally (PowerShell). Exit code 1 means at least one asset failed.
+& "C:\Unreal\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "C:\Unreal\Projects\AssetImportValid\AssetImportValid.uproject" -run=pythonscript -script="C:\Unreal\Projects\AssetImportValid\Content\Python\CI_AssetValidator.py" -nullrhi -unattended -stdout -AllowStdOutLogVerbosity -NoLogTimes

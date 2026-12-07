@@ -6,7 +6,7 @@
 #include "BaseObject.generated.h"
 
 UCLASS()
-class ASSETVALIDATE_PLUGIN_API UBaseObject : public UObject
+class ASSETIMPORTVALID_API UBaseObject : public UObject
 {
 	GENERATED_BODY()
 	
